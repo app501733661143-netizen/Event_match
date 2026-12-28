@@ -30,6 +30,16 @@
         "isHot": true
     },
     {
+        "eventTitle": "FOOTBALL | Globe Soccer Awards",
+        "matchTime": "2026-12-28 21:00:00",
+        "team1Logo": "https://www.globesoccer.com/wp-content/uploads/2026/07/Trofeo-2027.png",
+        "team2Logo": "https://www.globesoccer.com/wp-content/uploads/2026/07/Trofeo-2027.png",
+        "team1Title": "Globe Soccer Awards",
+        "team2Title": "Globe Soccer Awards",
+        "streamLink": "beIN ENGLISH FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd|drmScheme=clearkey&drmLicense=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e,) beIN SPORTS FHD,,https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?|drmScheme=clearkey&drmLicense=27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe,) beIN ESPNAOL FHD,,https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?|drmScheme=clearkey&drmLicense=74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c",
+        "isHot": true
+    },
+    {
         "eventTitle": "RUGBY | Prem Rugby",
         "matchTime": "2026-12-28 23:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/4201/image",
