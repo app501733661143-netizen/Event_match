@@ -56,7 +56,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3013/image",
         "team1Title": "FC Porto",
         "team2Title": "CD Nacional",
-        "streamLink": "BEIN SPORTS EN AQ,,https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?|drmScheme=clearkey&drmLicense=27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe,) BEIN SPORTS ES AQ,,https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?|drmScheme=clearkey&drmLicense=74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c,) SPORTDIGITAL DE AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd?|drmScheme=clearkey&drmLicense=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8",
+        "streamLink": "BEIN SPORTS EN AQ,,https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?|drmScheme=clearkey&drmLicense=27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe,) BEIN SPORTS ES AQ,,https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?|drmScheme=clearkey&drmLicense=74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c,) SPORTDIGITAL DE AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd?|drmScheme=clearkey&drmLicense=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8,) HD SERVER,,https://live1080.nyxelledgepipeline.com/live/channel4.flv,) SD STREAM,,http://193.47.62.44/hls/DNNNAA.m3u8",
         "isHot": true
     },
     {
@@ -66,8 +66,8 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/4296/image",
         "team1Title": "Arizona Wildcats",
         "team2Title": "Duke Blue Devils",
-        "streamLink": "SM IPTV Live,,https://playztv.pages.dev/sss/index.m3u8",
-        "isHot": false
+        "streamLink": "SM IPTV Live,,https://sportsbite.org/selfhost/cdn/s-00005335412de50ea77d.m3u8?cdn=1",
+        "isHot": true
     },
     {
         "eventTitle": "HOCKEY | World Junior Ice Hockey Championships",
@@ -156,7 +156,7 @@
         "team2Logo": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_0,w_1920,h_1080/c_fill,w_720,ar_16:9,f_auto,q_auto,g_auto/images/voltaxMediaLibrary/mmsport/wrestling_on_fannation/01j7cr769n5sz41833rh.jpg",
         "team1Title": "WWE RAW",
         "team2Title": "WWE RAW",
-        "streamLink": "SM IPTV,,https://ubuntu.fromthyheart.site/dailymotion/live/playlist/1.m3u8,) SD STREAM BK,,https://playztv.pages.dev/sss/index.m3u8",
+        "streamLink": "SM IPTV,,https://ubuntu.fromthyheart.site/dailymotion/live/playlist/1.m3u8",
         "isHot": false
     },
     {
