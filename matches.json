@@ -1,5 +1,15 @@
 [
     {
+        "eventTitle": "CRICKET | D3 Trophy T20 2026",
+        "matchTime": "2026-12-28 18:30:00",
+        "team1Logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
+        "team2Logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
+        "team1Title": "D3 Trophy T20",
+        "team2Title": "D3 Trophy T20",
+        "streamLink": "T SPORTS HD,,https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8,) T SPORTS - AQ,,https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8,) T SPORTS FHD,,http://103.209.196.22:84/feed1001/index.m3u8,) FANCODE [IND],,https://in-mc-vod.fancode.com/mumbai/4251690_english_hls_69f042dc2964168_1ta-di_h264/index.m3u8",
+        "isHot": true
+    },
+    {
         "eventTitle": "DARTS | Darts Live - WM",
         "matchTime": "2026-12-28 18:45:00",
         "team1Logo": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
@@ -16,7 +26,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/276648/image",
         "team1Title": "Arab Contractors FC",
         "team2Title": "Abu Qir Fertilizers SC",
-        "streamLink": "SM IPTV Live,,https://playztv.pages.dev/sss/index.m3u8",
+        "streamLink": "HD SERVER,,https://live1.zelvarmediatransit.com/live/channel1.flv?wsSecret=c18ebba604663f3d211bef6a35671f00&wsABSTime=1798504648,) HD SERVER,,https://live2.vortexstreamnodecdn.com/livecdn/channel-19.flv?auth_key=3000001798461183-0-0-e40bcaf112b282e4ba682a28951bf21e,) SD STREAM,,http://193.47.62.50/hls/I555AAAAAQQQQ.m3u8",
         "isHot": true
     },
     {
@@ -26,17 +36,17 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/58319/image",
         "team1Title": "El Gouna FC",
         "team2Title": "Ghazl El Mahalla FC",
-        "streamLink": "SM IPTV Live,,https://playztv.pages.dev/sss/index.m3u8",
+        "streamLink": "HD STREAM [BK[,,https://live2.zktsva.app/live/307240.m3u8,) FHD STREAM,,https://gckc0525.edgemaxcdn.org/live/chuoila/playlist.m3u8,) SD STREAM,,http://193.47.62.50/hls/I555AAAAAQQQQQ.m3u8",
         "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | Globe Soccer Awards",
         "matchTime": "2026-12-28 21:00:00",
-        "team1Logo": "https://www.globesoccer.com/wp-content/uploads/2026/07/Trofeo-2027.png",
-        "team2Logo": "https://www.globesoccer.com/wp-content/uploads/2026/07/Trofeo-2027.png",
+        "team1Logo": "https://pbs.twimg.com/profile_images/1856754302624124928/zp7Y_XR5.jpg",
+        "team2Logo": "https://pbs.twimg.com/profile_images/1856754302624124928/zp7Y_XR5.jpg",
         "team1Title": "Globe Soccer Awards",
         "team2Title": "Globe Soccer Awards",
-        "streamLink": "beIN ENGLISH FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd|drmScheme=clearkey&drmLicense=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e,) beIN SPORTS FHD,,https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?|drmScheme=clearkey&drmLicense=27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe,) beIN ESPNAOL FHD,,https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?|drmScheme=clearkey&drmLicense=74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c",
+        "streamLink": "DAZN EN/IT/FR/POR AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/na4flcvkn8/out/v1/175c1b42a95a45768fe03b3fef75d992/cenc.mpd|drmScheme=clearkey&drmLicense=cb3277e076c0eea770b5a2e7d01ccbda:61e509dc1b1f99dcb9256190446bf488,) BEIN SPORTS EN AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd|drmScheme=clearkey&drmLicense=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e,) beIN SPORTS FHD,,https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?|drmScheme=clearkey&drmLicense=27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe,) BEIN SPORTS ES AQ,,https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?|drmScheme=clearkey&drmLicense=74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c,) SKY TOP EVENT DE AQ,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901,) SD STREAM,,http://193.47.62.59/hls/ORRR.m3u8",
         "isHot": true
     },
     {
@@ -46,7 +56,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/4194/image",
         "team1Title": "Harlequin FC",
         "team2Title": "Northampton Saints",
-        "streamLink": "SM IPTV Live,,https://playztv.pages.dev/sss/index.m3u8",
+        "streamLink": "TNT SPORTS AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd|drmScheme=clearkey&drmLicense=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b,) FLO SPORTS AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5sxp9uvyez/out/v1/4484a71af5204219a7881175306e68a9/cenc.mpd|drmScheme=clearkey&drmLicense=7b87c59bba50e62ca4fef8ba2f79b99a:417b7577df2477d1842a4bb9eee852bc,) NOVA SPORT CZ AQ,,https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d,) SD STREAM,,http://193.47.62.55/hls/HUUUAAA.m3u8,) STAN SPORTS AQ (AUS),,https://fastlylive.stan.video/out/v1/live/live-7472580B/CENCxALL/timeline.mpd|drmScheme=clearkey&drmLicense=61bfe4de64ac3486a9bbec2d5cc07c37:f49c50669f419c2b3d5f0f26c338add7",
         "isHot": false
     },
     {
@@ -216,7 +226,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/5539/image",
         "team1Title": "Toronto Raptors",
         "team2Title": "New Orleans Pelicans",
-        "streamLink": "SM IPTV Live,,https://khala.futvivosk.com/global/nba1/index.m3u8?token=a2fc02014fa5dc8224d5a68da290e450ae82a367-60-1798507815-1798453815",
+        "streamLink": "SM IPTV Live,,https://khala.futvivosk.com:443/nba1/mono.m3u8?token=52746ed0c774de9dd187a25d3763a66e1f6eb5af-8e-1798487105-1798469105",
         "isHot": false
     },
     {
@@ -246,7 +256,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/4426/image",
         "team1Title": "Detroit Lions",
         "team2Title": "New York Giants",
-        "streamLink": "SM IPTV Live,,https://khala.futvivosk.com/global/espn2/index.m3u8?token=49dda04e9954940dac4a41b62e5d5e82460d75e9-70-1798507821-1798453821",
+        "streamLink": "SM IPTV Live,,https://khala.futvivosk.com:443/espn2/mono.m3u8?token=398351e0bac2181d073ff4cb787fc1635330aa15-a3-1798487105-1798469105",
         "isHot": false
     },
     {
@@ -256,7 +266,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3428/image",
         "team1Title": "Phoenix Suns",
         "team2Title": "Golden State Warriors",
-        "streamLink": "SM IPTV Live,,https://khala.futvivosk.com/global/nba3/index.m3u8?token=34db4b21e6e6b9d76e424c9c41a4fb7937f1ae92-51-1798507816-1798453816",
+        "streamLink": "SM IPTV Live,,https://khala.futvivosk.com:443/nba3/mono.m3u8?token=76c79e7bdc54931455ef5fe9bb17680e10009708-a3-1798487105-1798469105",
         "isHot": false
     },
     {
@@ -827,16 +837,6 @@
         "team1Title": "Jack Paul",
         "team2Title": "Cedric Doumbe",
         "streamLink": "DAZN PPV HD,,https://chatgpt.hereisman.net/playlist/63383/load-playlist-multi?&.m3u8,) SERVER 1 HD,,https://chatgpt.hereisman.net/playlist/63381/load-playlist-multi?&.m3u8,) SERVER 2 HD,,https://chatgpt.hereisman.net/playlist/63382/load-playlist-multi?&.m3u8,) SD STREAM,,http://193.47.62.44/hls/LLLL.m3u8",
-        "isHot": false
-    },
-    {
-        "eventTitle": "CRICKET | D3 Trophy T20 2026",
-        "matchTime": "2026-12-28 12:30:00",
-        "team1Logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
-        "team2Logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
-        "team1Title": "D3 Trophy T20",
-        "team2Title": "D3 Trophy T20",
-        "streamLink": "T SPORTS HD,,https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8,) T SPORTS - AQ,,https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8,) T SPORTS FHD,,http://103.209.196.22:84/feed1001/index.m3u8,) FANCODE [IND],,https://in-mc-vod.fancode.com/mumbai/4251690_english_hls_69f042dc2964168_1ta-di_h264/index.m3u8",
         "isHot": false
     },
     {
