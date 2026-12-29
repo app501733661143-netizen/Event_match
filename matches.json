@@ -1,82 +1,12 @@
 [
     {
-        "eventTitle": "AMERICAN FOOTBALL | NCAA Division FBS",
-        "matchTime": "2026-12-29 04:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/4343/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/4296/image",
-        "team1Title": "Arizona Wildcats",
-        "team2Title": "Duke Blue Devils",
-        "streamLink": "SM IPTV Live,,https://sportsbite.org/selfhost/cdn/s-00005335412de50ea77d.m3u8?cdn=1",
-        "isHot": true
-    },
-    {
-        "eventTitle": "HOCKEY | World Junior Ice Hockey Championships",
-        "matchTime": "2026-12-29 05:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/39511/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/39516/image",
-        "team1Title": "Canada U20",
-        "team2Title": "Latvia U20",
-        "streamLink": "TSN SPORTS - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd|drmScheme=clearkey&drmLicense=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8,) TSN SPORTS - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd|drmScheme=clearkey&drmLicense=abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7,) TSN SPORTS - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd|drmScheme=clearkey&drmLicense=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d",
-        "isHot": true
-    },
-    {
-        "eventTitle": "HOCKEY | NHL",
-        "matchTime": "2026-12-29 06:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3680/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3694/image",
-        "team1Title": "Carolina Hurricanes",
-        "team2Title": "Tampa Bay Lightning",
-        "streamLink": "",
-        "isHot": true
-    },
-    {
-        "eventTitle": "HOCKEY | NHL",
-        "matchTime": "2026-12-29 06:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3676/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3696/image",
-        "team1Title": "Winnipeg Jets",
-        "team2Title": "San Jose Sharks",
-        "streamLink": "SM IPTV Live,,https://live-ng.kinescopecdn.net/001a3ba3-61a8-415f-b370-54165b4ae187/master.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "HOCKEY | NHL",
-        "matchTime": "2026-12-29 06:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3687/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3705/image",
-        "team1Title": "Florida Panthers",
-        "team2Title": "Nashville Predators",
-        "streamLink": "SM IPTV Live,,https://live-ng.kinescopecdn.net/490d93fe-ad25-4a99-8137-2253e90140e6/master.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "HOCKEY | NHL",
-        "matchTime": "2026-12-29 06:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3678/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3685/image",
-        "team1Title": "Buffalo Sabres",
-        "team2Title": "Detroit Red Wings",
-        "streamLink": "SM IPTV Live,,https://live-ng.kinescopecdn.net/f4223cc3-cd32-4059-a6ec-0d0b2e64044f/master.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "HOCKEY | NHL",
-        "matchTime": "2026-12-29 06:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3691/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3686/image",
-        "team1Title": "Washington Capitals",
-        "team2Title": "Edmonton Oilers",
-        "streamLink": "PREMIER SPORTS AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd|drmScheme=clearkey&drmLicense=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19,) SKY TOP EVENT DE AQ,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901",
-        "isHot": true
-    },
-    {
         "eventTitle": "CRICKET | Trans-Tasman Trophy",
         "matchTime": "2026-12-29 06:30:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/187746/image",
         "team2Logo": "https://img.sofascore.com/api/v1/team/187755/image",
         "team1Title": "Australia",
         "team2Title": "New Zealand",
-        "streamLink": "TNT SPORTS - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749,) FANCODE AQ,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|drmScheme=clearkey&drmLicense=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6,) TAPMAD - AQ [50 FPS],,https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8,) WILLOW SPORTS AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd|drmScheme=clearkey&drmLicense=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247,) TEN SPORTS HD,,https://live.msnetworks.net/ten-sports/master.m3u8,) PTV SPORTS HD,,https://live.msnetworks.net/ptv-sports/master.m3u8",
+        "streamLink": "WILLOW,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/9qbt7fdfzu/out/v1/d57e990b9ac146b1a45960514f7c5b87/cenc.mpd|drmScheme=clearkey&drmLicense=03924ce20f5f349c7744f18ebf042faf:ff127f11989b46eff87bf68fa2ff54c0,) TNT SPORTS - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749,) FANCODE AQ,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|drmScheme=clearkey&drmLicense=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6,) TAPMAD - AQ [50 FPS],,https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8,) WILLOW SPORTS AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd|drmScheme=clearkey&drmLicense=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247,) TEN SPORTS HD,,https://live.msnetworks.net/ten-sports/master.m3u8,) PTV SPORTS HD,,https://live.msnetworks.net/ptv-sports/master.m3u8",
         "isHot": true
     },
     {
@@ -86,7 +16,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/5539/image",
         "team1Title": "Toronto Raptors",
         "team2Title": "New Orleans Pelicans",
-        "streamLink": "SM IPTV Live,,http://193.47.62.44/hls/KKKKfA.m3u8,) HD SERVER,,https://live1080.nyxelledgepipeline.com/live/channel25.flv",
+        "streamLink": "SERVER 1 HD,,https://chatgpt.hereisman.net/playlist/63571/load-playlist-multi?&.m3u8,) HD SERVER,,https://live1080.nyxelledgepipeline.com/live/channel25.flv,) SERVER 2 HD,,https://chatgpt.hereisman.net/playlist/63575/load-playlist-multi?&.m3u8,) HD QUALITY,,https://live-ng.kinescopecdn.net/826be25c-fe99-4e72-be34-466e280f7116/master.m3u8,) LOW QUALITY,,http://193.47.62.44/hls/KKKKfA.m3u8",
         "isHot": true
     },
     {
@@ -116,7 +46,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/4426/image",
         "team1Title": "Detroit Lions",
         "team2Title": "New York Giants",
-        "streamLink": "TSN SPORTS - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd|drmScheme=clearkey&drmLicense=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37,) SKY TOP EVENT,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901,) TSN 4 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd|drmScheme=clearkey&drmLicense=abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7",
+        "streamLink": "ESPN MNF (Multi-Audio),,https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/4mq3futqw3/out/v1/4a998517421e43f583fb22991d68a5d1/cenc.mpd|drmScheme=clearkey&drmLicense=d563deb8534f042cf3e61e91ac13d199:e4f0979bd5c59bca453ae95d86cc8be8,) TSN SPORTS - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd|drmScheme=clearkey&drmLicense=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37,) SKY TOP EVENT,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901,) TSN 4 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd|drmScheme=clearkey&drmLicense=abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7,) ESPN DEPORTES FHD,,https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd|drmScheme=clearkey&drmLicense=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7,) ESPNMNF HD,,https://chatgpt.hereisman.net/playlist/63583/load-playlist-multi?&.m3u8,) PatMcAfee Live HD,,https://chatgpt.hereisman.net/playlist/63584/load-playlist-multi?&.m3u8,) SERVER 1 HD,,https://chatgpt.hereisman.net/playlist/63555/load-playlist-multi?&.m3u8,) SERVER 2 HD,,https://chatgpt.hereisman.net/playlist/63553/load-playlist-multi?&.m3u8,) SERVER 3 HD,,https://chatgpt.hereisman.net/playlist/63554/load-playlist-multi?&.m3u8,) FHD QUALITY,,https://live-ng.kinescopecdn.net/284117b9-a0e1-48a5-a4fa-6f592579c89a/master.m3u8,) HD QUALITY,,http://193.47.62.55/hls/LLLLX.m3u8,) LOW QUALITY,,http://193.47.62.55/hls/LLLL.m3u8",
         "isHot": true
     },
     {
@@ -126,7 +56,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3428/image",
         "team1Title": "Phoenix Suns",
         "team2Title": "Golden State Warriors",
-        "streamLink": "SM IPTV Live,,http://193.47.62.44/hls/KKKKfAA.m3u8,) HD SERVER,,https://live1080.nyxelledgepipeline.com/live/channel27.flv",
+        "streamLink": "SUNS CAM. FHD,,https://digitalstream.nba.com/s/q/iq__hvRw8y4ipBEHUCkEnRWX2fgoqyT/rep/playout/default/hls-clear/playlist.m3u8?,) WARRIORS CAM. FHD,,https://digitalstream.nba.com/s/q/iq__MS2XawvqTDwcXLXLTuJrrR8WfHG/rep/playout/default/hls-clear/playlist.m3u8?,) SM IPTV Live,,http://193.47.62.44/hls/KKKKfAA.m3u8,) HD SERVER,,https://live1080.nyxelledgepipeline.com/live/channel27.flv,) SERVER 1 HD,,https://chatgpt.hereisman.net/playlist/63588/load-playlist-multi?&.m3u8,) HD QUALITY,,https://live-ng.kinescopecdn.net/5d1cf9e2-7f76-465d-a2a5-846ff2665768/master.m3u8",
         "isHot": true
     },
     {
@@ -136,8 +66,8 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3688/image",
         "team1Title": "Vancouver Canucks",
         "team2Title": "Los Angeles Kings",
-        "streamLink": "PREMIER SPORTS AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd|drmScheme=clearkey&drmLicense=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f",
-        "isHot": false
+        "streamLink": "PREMIER SPORTS AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd|drmScheme=clearkey&drmLicense=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f,) SM IPTV Live,,https:\\/\\/chatgpt.hereisman.net\\/playlist\\/63589\\/load-playlist,) AQ,,https://live-ng.kinescopecdn.net/bad84a23-5967-495a-b19a-e79673521f83/master.m3u8,) HD SERVER,,https://chatgpt.hereisman.net/playlist/63589/load-playlist",
+        "isHot": true
     },
     {
         "eventTitle": "BASKETBALL | NBA",
@@ -147,7 +77,7 @@
         "team1Title": "Denver Nuggets",
         "team2Title": "Minnesota Timberwolves",
         "streamLink": "NBC SPORTS AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dx5hfbpk7u/out/v1/c14185a397544650b9761d43ad2e8e91/cenc.mpd|drmScheme=clearkey&drmLicense=36a385124dcdfb2f0969935065e03afa:ccecd65514dff22eae493b975ccf9a9e,) SKY SPORTS MIX DE AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd|drmScheme=clearkey&drmLicense=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0,) SKY TOP EVENT DE AQ,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901,) HD SERVER,,https://live1080.nyxelledgepipeline.com/live/channel29.flv",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "CRICKET | D3 Trophy T20 2026",
@@ -226,7 +156,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/234227/image",
         "team1Title": "United",
         "team2Title": "Khor Fakkan",
-        "streamLink": "SM IPTV Live,,https://playztv.pages.dev/sss/index.m3u8",
+        "streamLink": "SM IPTV Live,,https://khala.futvivosk.com/global/disney4/index.m3u8?token=1d52585e54ca3ef21996b33c0160564623fbb1e8-a0-1798554625-1798500625",
         "isHot": false
     },
     {
@@ -300,6 +230,16 @@
         "isHot": false
     },
     {
+        "eventTitle": "CRICKET | Twenty20 International Women",
+        "matchTime": "2026-12-29 22:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/213118/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/213119/image",
+        "team1Title": "South Africa Women",
+        "team2Title": "India Women",
+        "streamLink": "SM IPTV Live,,https://playztv.pages.dev/sss/index.m3u8",
+        "isHot": false
+    },
+    {
         "eventTitle": "MIXED MARTIAL ARTS | OKTAGON 100",
         "matchTime": "2026-12-29 23:00:00",
         "team1Logo": "https://s3.eu-central-1.amazonaws.com/rausgegangen/StdikrrxRqCvjj0YFms5_oktoktagon-symbolfullcolorbila.png",
@@ -326,7 +266,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/46/image",
         "team1Title": "Wrexham",
         "team2Title": "Blackburn Rovers",
-        "streamLink": "SM IPTV Live,,https://playztv.pages.dev/sss/index.m3u8",
+        "streamLink": "SM IPTV Live,,https://khala.futvivosk.com/global/espn5/index.m3u8?token=62eb491dec8b21f79c453ee40e4bc7e44c00094e-29-1798554623-1798500623",
         "isHot": false
     },
     {
@@ -396,7 +336,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/30/image",
         "team1Title": "Tottenham Hotspur",
         "team2Title": "Brighton & Hove Albion",
-        "streamLink": "SM IPTV Live,,https://playztv.pages.dev/sss/index.m3u8",
+        "streamLink": "SM IPTV Live,,https://khala.futvivosk.com/global/disney1/index.m3u8?token=c00c6613b48be0fce4b5bae491516bb57bfa05df-e2-1798554627-1798500627",
         "isHot": false
     },
     {
@@ -406,7 +346,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/34/image",
         "team1Title": "Hull City",
         "team2Title": "Leeds United",
-        "streamLink": "SM IPTV Live,,https://playztv.pages.dev/sss/index.m3u8",
+        "streamLink": "SM IPTV Live,,https://khala.futvivosk.com/global/disney2/index.m3u8?token=392d50279f9042a02a9fbca26e2b221b5a5bd32e-ec-1798554630-1798500630",
         "isHot": false
     },
     {
@@ -546,7 +486,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/17/image",
         "team1Title": "Everton",
         "team2Title": "Manchester City",
-        "streamLink": "SM IPTV Live,,https://playztv.pages.dev/sss/index.m3u8",
+        "streamLink": "SM IPTV Live,,https://khala.futvivosk.com/global/disney3/index.m3u8?token=d526803ac3d9db74f15de32aadd5495df2ad5fa5-fd-1798554630-1798500630",
         "isHot": false
     },
     {
@@ -556,7 +496,17 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/37/image",
         "team1Title": "Southampton",
         "team2Title": "West Ham United",
-        "streamLink": "SM IPTV Live,,https://playztv.pages.dev/sss/index.m3u8",
+        "streamLink": "SM IPTV Live,,https://khala.futvivosk.com/global/disney4/index.m3u8?token=1d52585e54ca3ef21996b33c0160564623fbb1e8-a0-1798554625-1798500625",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Liga Portugal Betclic",
+        "matchTime": "2026-12-30 02:45:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3006/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3001/image",
+        "team1Title": "Benfica",
+        "team2Title": "Sporting CP",
+        "streamLink": "SM IPTV Live,,https://khala.futvivosk.com/global/dsportsar/index.m3u8?token=5f13d12cbf9395c2c937ad03e2cdb6a5bd70006f-9a-1798554647-1798500647",
         "isHot": false
     },
     {
@@ -586,7 +536,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/14/image",
         "team1Title": "Newcastle United",
         "team2Title": "Nottingham Forest",
-        "streamLink": "SM IPTV Live,,https://playztv.pages.dev/sss/index.m3u8",
+        "streamLink": "SM IPTV Live,,https://khala.futvivosk.com/global/disney1/index.m3u8?token=4d5838c5543708bb26f4546189818d333bf17950-e2-1798554634-1798500634",
         "isHot": false
     },
     {
@@ -596,7 +546,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/42/image",
         "team1Title": "Fulham",
         "team2Title": "Arsenal",
-        "streamLink": "SM IPTV Live,,https://playztv.pages.dev/sss/index.m3u8",
+        "streamLink": "SM IPTV Live,,https://khala.futvivosk.com/global/disney2/index.m3u8?token=2f51cae2613a0d9663c52da3c29615e73ed72480-0b-1798554636-1798500636",
         "isHot": false
     },
     {
@@ -606,7 +556,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/60/image",
         "team1Title": "Crystal Palace",
         "team2Title": "Bournemouth",
-        "streamLink": "SM IPTV Live,,https://playztv.pages.dev/sss/index.m3u8",
+        "streamLink": "SM IPTV Live,,https://khala.futvivosk.com/global/disney4/index.m3u8?token=6052344a3a9d4d163c2647d54f72db2d78536e10-5d-1798554638-1798500638",
         "isHot": false
     },
     {
@@ -616,7 +566,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/41/image",
         "team1Title": "Manchester United",
         "team2Title": "Sunderland",
-        "streamLink": "SM IPTV Live,,https://playztv.pages.dev/sss/index.m3u8",
+        "streamLink": "SM IPTV Live,,https://khala.futvivosk.com/global/disney3/index.m3u8?token=31a2c0c0368a27f62ee99e2be1ddd94a14410473-60-1798554637-1798500637",
         "isHot": false
     },
     {
@@ -626,7 +576,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/50/image",
         "team1Title": "Coventry City",
         "team2Title": "Brentford",
-        "streamLink": "SM IPTV Live,,https://playztv.pages.dev/sss/index.m3u8",
+        "streamLink": "SM IPTV Live,,https://khala.futvivosk.com/global/disney5/index.m3u8?token=2b74bb97a8e12e5529826829fcc9cb38002217b6-8b-1798554640-1798500640",
         "isHot": false
     },
     {
@@ -636,7 +586,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/38/image",
         "team1Title": "Ipswich Town",
         "team2Title": "Chelsea",
-        "streamLink": "SM IPTV Live,,https://playztv.pages.dev/sss/index.m3u8",
+        "streamLink": "SM IPTV Live,,https://khala.futvivosk.com/global/disney7/index.m3u8?token=aecd3233e6f7c75a696f82ba8430f7f96c0ff559-9f-1798554644-1798500644",
         "isHot": false
     },
     {
@@ -646,7 +596,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/44/image",
         "team1Title": "Aston Villa",
         "team2Title": "Liverpool FC",
-        "streamLink": "SM IPTV Live,,https://playztv.pages.dev/sss/index.m3u8",
+        "streamLink": "SM IPTV Live,,https://khala.futvivosk.com/global/disney6/index.m3u8?token=ee1a2d8be6fa33d90e570a642270c48329c8ad31-07-1798554640-1798500640",
         "isHot": false
     },
     {
@@ -686,7 +636,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/56021/image",
         "team1Title": "Al-Ittihad",
         "team2Title": "Al-Taawoun",
-        "streamLink": "SM IPTV Live,,http://193.47.62.59/hls/LEEEE.m3u8",
+        "streamLink": "SM IPTV Live,,https://playztv.pages.dev/sss/index.m3u8",
         "isHot": false
     },
     {
@@ -726,7 +676,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/187745/image",
         "team1Title": "India",
         "team2Title": "Zimbabwe",
-        "streamLink": "SM IPTV Live,,https://playztv.pages.dev/sss/index.m3u8",
+        "streamLink": "SM IPTV Live,,https://khala.futvivosk.com/global/nba3/index.m3u8?token=9864ea6fdcf293a869477e4c62dd56e87bf23d4f-ea-1798554608-1798500608",
         "isHot": false
     },
     {
@@ -900,16 +850,6 @@
         "isHot": false
     },
     {
-        "eventTitle": "FOOTBALL | Liga Portugal Betclic",
-        "matchTime": "2026-12-29 00:45:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3010/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/25777/image",
-        "team1Title": "Gil Vicente",
-        "team2Title": "FC Arouca",
-        "streamLink": "HD SERVER,,https://live1080.nyxelledgepipeline.com/live/channel11.flv,) HD SERVER,,https://live2.vortexstreamnodecdn.com/livecdn/channel-11.flv?auth_key=3000001798482912-0-0-fffd9f7644d3f6bb1fd66b87894c1904,) SD STREAM,,http://193.47.62.59/hls/DNNN.m3u8",
-        "isHot": false
-    },
-    {
         "eventTitle": "DARTS | Darts Live - WM",
         "matchTime": "2026-12-29 01:00:00",
         "team1Logo": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
@@ -921,42 +861,52 @@
     },
     {
         "eventTitle": "HOCKEY | NHL",
-        "matchTime": "2026-12-29 01:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3689/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/257523/image",
-        "team1Title": "Minnesota Wild",
-        "team2Title": "Vegas Golden Knights",
-        "streamLink": "PREMIER SPORTS AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd|drmScheme=clearkey&drmLicense=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19,) SKY TOP EVENT DE AQ,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901,) SKY SPORTS MIX DE AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd|drmScheme=clearkey&drmLicense=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0,) SPORTCAT - AQ,,https://live-ng.kinescopecdn.net/a4a26e48-dd35-4021-a572-1e8dd5c68669/master.m3u8,) SM IPTV Live,,https:\\/\\/chatgpt.hereisman.net\\/playlist\\/63537\\/load-playlist,) HD SERVER,,https://chatgpt.hereisman.net/playlist/63537/load-playlist",
+        "matchTime": "2026-12-29 06:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3680/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3694/image",
+        "team1Title": "Carolina Hurricanes",
+        "team2Title": "Tampa Bay Lightning",
+        "streamLink": "SM IPTV Live,,https:\\/\\/chatgpt.hereisman.net\\/playlist\\/63564\\/load-playlist,) AQ,,https://live-ng.kinescopecdn.net/c30a7276-a17c-42ac-baac-ecf3f6e773ec/master.m3u8,) HD SERVER,,https://chatgpt.hereisman.net/playlist/63564/load-playlist",
         "isHot": false
     },
     {
-        "eventTitle": "AMERICAN FOOTBALL | NCAA Division FBS",
-        "matchTime": "2026-12-29 01:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/4336/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/4351/image",
-        "team1Title": "Virginia Tech Hokies",
-        "team2Title": "Army Knights",
-        "streamLink": "TSN SPORTS AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd|drmScheme=clearkey&drmLicense=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37,) HD SERVER,,https://chatgpt.hereisman.net/playlist/63536/load-playlist",
+        "eventTitle": "HOCKEY | NHL",
+        "matchTime": "2026-12-29 06:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3676/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3696/image",
+        "team1Title": "Winnipeg Jets",
+        "team2Title": "San Jose Sharks",
+        "streamLink": "SM IPTV Live,,https:\\/\\/chatgpt.hereisman.net\\/playlist\\/63582\\/load-playlist,) AQ,,https://live-ng.kinescopecdn.net/001a3ba3-61a8-415f-b370-54165b4ae187/master.m3u8,) HD SERVER,,https://chatgpt.hereisman.net/playlist/63582/load-playlist",
         "isHot": false
     },
     {
-        "eventTitle": "HOCKEY | World Junior Ice Hockey Championships",
-        "matchTime": "2026-12-29 02:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/7961/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/39515/image",
-        "team1Title": "Slovakia U20",
-        "team2Title": "USA U20",
-        "streamLink": "TSN SPORTS - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd|drmScheme=clearkey&drmLicense=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8,) CT SPORTS CZ AQ,,https://dash2.antik.sk/stream/nvidia_ct_sport/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d,) HD SERVER,,https://chatgpt.hereisman.net/playlist/63542/load-playlist,) SD STREAM,,http://193.47.62.41/hls/DNNNA.m3u8",
+        "eventTitle": "HOCKEY | NHL",
+        "matchTime": "2026-12-29 06:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3687/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3705/image",
+        "team1Title": "Florida Panthers",
+        "team2Title": "Nashville Predators",
+        "streamLink": "SM IPTV Live,,https:\\/\\/chatgpt.hereisman.net\\/playlist\\/63563\\/load-playlist,) AQ,,https://live-ng.kinescopecdn.net/490d93fe-ad25-4a99-8137-2253e90140e6/master.m3u8,) HD SERVER,,https://chatgpt.hereisman.net/playlist/63563/load-playlist",
         "isHot": false
     },
     {
-        "eventTitle": "FOOTBALL | Liga Portugal Betclic",
-        "matchTime": "2026-12-29 02:45:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3002/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3013/image",
-        "team1Title": "FC Porto",
-        "team2Title": "CD Nacional",
-        "streamLink": "BEIN SPORTS EN AQ,,https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?|drmScheme=clearkey&drmLicense=27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe,) BEIN SPORTS ES AQ,,https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?|drmScheme=clearkey&drmLicense=74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c,) SPORTDIGITAL DE AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd?|drmScheme=clearkey&drmLicense=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8,) HD SERVER,,https://live1080.nyxelledgepipeline.com/live/channel4.flv,) SD STREAM,,http://193.47.62.44/hls/DNNNAA.m3u8",
+        "eventTitle": "HOCKEY | NHL",
+        "matchTime": "2026-12-29 06:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3678/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3685/image",
+        "team1Title": "Buffalo Sabres",
+        "team2Title": "Detroit Red Wings",
+        "streamLink": "SM IPTV Live,,https:\\/\\/chatgpt.hereisman.net\\/playlist\\/63560\\/load-playlist,) AQ,,https://live-ng.kinescopecdn.net/f4223cc3-cd32-4059-a6ec-0d0b2e64044f/master.m3u8,) HD SERVER,,https://chatgpt.hereisman.net/playlist/63560/load-playlist",
+        "isHot": false
+    },
+    {
+        "eventTitle": "HOCKEY | NHL",
+        "matchTime": "2026-12-29 06:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3691/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3686/image",
+        "team1Title": "Washington Capitals",
+        "team2Title": "Edmonton Oilers",
+        "streamLink": "PREMIER SPORTS AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd|drmScheme=clearkey&drmLicense=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19,) SKY TOP EVENT DE AQ,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901,) SM IPTV Live,,https:\\/\\/chatgpt.hereisman.net\\/playlist\\/63558\\/load-playlist,) SD STREAM,,https://live-ng.kinescopecdn.net/995118fa-f0aa-4ca2-abb1-fc68678e6381/master.m3u8,) HD SERVER,,https://chatgpt.hereisman.net/playlist/63558/load-playlist",
         "isHot": false
     }
 ]
