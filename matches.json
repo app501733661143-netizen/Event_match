@@ -1,15 +1,5 @@
 [
     {
-        "eventTitle": "CRICKET | D3 Trophy T20 2026",
-        "matchTime": "2026-12-29 12:30:00",
-        "team1Logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
-        "team2Logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
-        "team1Title": "D3 Trophy T20",
-        "team2Title": "D3 Trophy T20",
-        "streamLink": "T SPORTS HD,,https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8,) T SPORTS - AQ,,https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8,) T SPORTS FHD,,http://103.209.196.22:84/feed1001/index.m3u8,) FANCODE [IND],,https://in-mc-vod.fancode.com/mumbai/4251690_english_hls_69f042dc2964168_1ta-di_h264/index.m3u8",
-        "isHot": true
-    },
-    {
         "eventTitle": "CRICKET | Basil D'Oliveira Trophy",
         "matchTime": "2026-12-29 14:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/187747/image",
@@ -38,6 +28,16 @@
         "team2Title": "Wellington Phoenix",
         "streamLink": "TNT SPORTS - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd?|drmScheme=clearkey&drmLicense=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca,) HD SERVER,,https://live1080.nyxelledgepipeline.com/live/channel1.flv,) FANCODE [IND],,https://in-mc-vod.fancode.com/mumbai/4249884_english_hls_02dbf665a899078_1ta-di_h264/index.m3u8,) SD STREAM,,http://193.47.62.41/hls/JUJUJUA.m3u8",
         "isHot": true
+    },
+    {
+        "eventTitle": "DARTS | Darts Live - WM",
+        "matchTime": "2026-12-29 18:45:00",
+        "team1Logo": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
+        "team2Logo": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
+        "team1Title": "Darts",
+        "team2Title": "Darts",
+        "streamLink": "SPORT 1 DE AQ,,https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd|drmScheme=clearkey&drmLicense=98f2ab49605f0469a4b97de40277fca0:7ed06b6908edc372f2cb8ef2df2615d0,) NOVA SPORT CZ AQ,,https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d,) SD STREAM,,http://193.47.62.41/hls/EEEEAAAAAA.m3u8",
+        "isHot": false
     },
     {
         "eventTitle": "FOOTBALL | UAE Pro League",
@@ -750,16 +750,6 @@
         "isHot": false
     },
     {
-        "eventTitle": "DARTS | Darts Live - WM",
-        "matchTime": "2026-12-29 01:00:00",
-        "team1Logo": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
-        "team2Logo": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
-        "team1Title": "Darts",
-        "team2Title": "Darts",
-        "streamLink": "DAZN EN AQ,,https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/7kfslxkg8o/out/v1/c0937ea3fa0347eeba0b2c074b41dc51/cenc.mpd|drmScheme=clearkey&drmLicense=75dd14f9eaeaa52e9005d643a759725a:c311a1bf00768e7b161c2af97a31e130,) DAZN DE AQ,,https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/zqzt426zfv/out/v1/4028d5b8416b494da6c173e143b24934/cenc.mpd|drmScheme=clearkey&drmLicense=27b7b5d0f95516299d2b9ef7a8913b54:0d58b46fb0a50a37771e0b3da4d45718,) SPORT 1 DE AQ,,https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd|drmScheme=clearkey&drmLicense=98f2ab49605f0469a4b97de40277fca0:7ed06b6908edc372f2cb8ef2df2615d0,) NOVA SPORT CZ AQ,,https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d,) SD STREAM,,http://193.47.62.41/hls/EEEEAAAAAA.m3u8",
-        "isHot": false
-    },
-    {
         "eventTitle": "BASKETBALL | NBA",
         "matchTime": "2026-12-29 06:30:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/3433/image",
@@ -827,6 +817,16 @@
         "team1Title": "Denver Nuggets",
         "team2Title": "Minnesota Timberwolves",
         "streamLink": "NBC SPORTS AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dx5hfbpk7u/out/v1/c14185a397544650b9761d43ad2e8e91/cenc.mpd|drmScheme=clearkey&drmLicense=36a385124dcdfb2f0969935065e03afa:ccecd65514dff22eae493b975ccf9a9e,) SKY SPORTS MIX DE AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd|drmScheme=clearkey&drmLicense=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0,) SKY TOP EVENT DE AQ,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901,) HD SERVER,,https://live1080.nyxelledgepipeline.com/live/channel29.flv",
+        "isHot": false
+    },
+    {
+        "eventTitle": "CRICKET | D3 Trophy T20 2026",
+        "matchTime": "2026-12-29 12:30:00",
+        "team1Logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
+        "team2Logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
+        "team1Title": "D3 Trophy T20",
+        "team2Title": "D3 Trophy T20",
+        "streamLink": "T SPORTS HD,,https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8,) T SPORTS - AQ,,https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8,) T SPORTS FHD,,http://103.209.196.22:84/feed1001/index.m3u8,) FANCODE [IND],,https://in-mc-vod.fancode.com/mumbai/4251690_english_hls_69f042dc2964168_1ta-di_h264/index.m3u8",
         "isHot": false
     }
 ]
