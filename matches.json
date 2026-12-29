@@ -1,25 +1,5 @@
 [
     {
-        "eventTitle": "HOCKEY | World Junior Ice Hockey Championships",
-        "matchTime": "2026-12-29 02:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/7961/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/39515/image",
-        "team1Title": "Slovakia U20",
-        "team2Title": "USA U20",
-        "streamLink": "TSN SPORTS - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd|drmScheme=clearkey&drmLicense=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8,) CT SPORTS CZ AQ,,https://dash2.antik.sk/stream/nvidia_ct_sport/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d,) HD SERVER,,https://chatgpt.hereisman.net/playlist/63542/load-playlist,) SD STREAM,,http://193.47.62.41/hls/DNNNA.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Liga Portugal Betclic",
-        "matchTime": "2026-12-29 02:45:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3002/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3013/image",
-        "team1Title": "FC Porto",
-        "team2Title": "CD Nacional",
-        "streamLink": "BEIN SPORTS EN AQ,,https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?|drmScheme=clearkey&drmLicense=27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe,) BEIN SPORTS ES AQ,,https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?|drmScheme=clearkey&drmLicense=74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c,) SPORTDIGITAL DE AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd?|drmScheme=clearkey&drmLicense=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8,) HD SERVER,,https://live1080.nyxelledgepipeline.com/live/channel4.flv,) SD STREAM,,http://193.47.62.44/hls/DNNNAA.m3u8",
-        "isHot": true
-    },
-    {
         "eventTitle": "AMERICAN FOOTBALL | NCAA Division FBS",
         "matchTime": "2026-12-29 04:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/4343/image",
@@ -117,7 +97,7 @@
         "team1Title": "WWE RAW",
         "team2Title": "WWE RAW",
         "streamLink": "SM IPTV,,https://ubuntu.fromthyheart.site/dailymotion/live/playlist/1.m3u8,) SD STREAM BK,,http://193.47.62.41/hls/KKKKf.m3u8",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "BASKETBALL | NBA",
@@ -127,7 +107,7 @@
         "team1Title": "Boston Celtics",
         "team2Title": "Cleveland Cavaliers",
         "streamLink": "TSN SPORTS AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd|drmScheme=clearkey&drmLicense=85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0,) NBC SPORTS AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dx5hfbpk7u/out/v1/c14185a397544650b9761d43ad2e8e91/cenc.mpd|drmScheme=clearkey&drmLicense=36a385124dcdfb2f0969935065e03afa:ccecd65514dff22eae493b975ccf9a9e,) SKY SPORTS MIX DE AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd|drmScheme=clearkey&drmLicense=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0,) HD SERVER,,https://live1080.nyxelledgepipeline.com/live/channel29.flv",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "AMERICAN FOOTBALL | NFL",
@@ -137,7 +117,7 @@
         "team1Title": "Detroit Lions",
         "team2Title": "New York Giants",
         "streamLink": "TSN SPORTS - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd|drmScheme=clearkey&drmLicense=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37,) SKY TOP EVENT,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901,) TSN 4 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd|drmScheme=clearkey&drmLicense=abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "BASKETBALL | NBA",
@@ -147,7 +127,7 @@
         "team1Title": "Phoenix Suns",
         "team2Title": "Golden State Warriors",
         "streamLink": "SM IPTV Live,,http://193.47.62.44/hls/KKKKfAA.m3u8,) HD SERVER,,https://live1080.nyxelledgepipeline.com/live/channel27.flv",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "HOCKEY | NHL",
@@ -746,7 +726,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/187745/image",
         "team1Title": "India",
         "team2Title": "Zimbabwe",
-        "streamLink": "SM IPTV Live,,https://khala.futvivosk.com/global/nba9/index.m3u8?token=4b3e3ba24e753624b72ea6fe7367d30a16213d8f-11-1798527612-1798473612",
+        "streamLink": "SM IPTV Live,,https://playztv.pages.dev/sss/index.m3u8",
         "isHot": false
     },
     {
@@ -957,6 +937,26 @@
         "team1Title": "Virginia Tech Hokies",
         "team2Title": "Army Knights",
         "streamLink": "TSN SPORTS AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd|drmScheme=clearkey&drmLicense=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37,) HD SERVER,,https://chatgpt.hereisman.net/playlist/63536/load-playlist",
+        "isHot": false
+    },
+    {
+        "eventTitle": "HOCKEY | World Junior Ice Hockey Championships",
+        "matchTime": "2026-12-29 02:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/7961/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/39515/image",
+        "team1Title": "Slovakia U20",
+        "team2Title": "USA U20",
+        "streamLink": "TSN SPORTS - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd|drmScheme=clearkey&drmLicense=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8,) CT SPORTS CZ AQ,,https://dash2.antik.sk/stream/nvidia_ct_sport/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d,) HD SERVER,,https://chatgpt.hereisman.net/playlist/63542/load-playlist,) SD STREAM,,http://193.47.62.41/hls/DNNNA.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Liga Portugal Betclic",
+        "matchTime": "2026-12-29 02:45:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3002/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3013/image",
+        "team1Title": "FC Porto",
+        "team2Title": "CD Nacional",
+        "streamLink": "BEIN SPORTS EN AQ,,https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?|drmScheme=clearkey&drmLicense=27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe,) BEIN SPORTS ES AQ,,https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?|drmScheme=clearkey&drmLicense=74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c,) SPORTDIGITAL DE AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd?|drmScheme=clearkey&drmLicense=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8,) HD SERVER,,https://live1080.nyxelledgepipeline.com/live/channel4.flv,) SD STREAM,,http://193.47.62.44/hls/DNNNAA.m3u8",
         "isHot": false
     }
 ]
