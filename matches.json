@@ -1,15 +1,5 @@
 [
     {
-        "eventTitle": "CRICKET | Basil D'Oliveira Trophy",
-        "matchTime": "2026-12-29 14:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/187747/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/187757/image",
-        "team1Title": "South Africa",
-        "team2Title": "England",
-        "streamLink": "WILLOW - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/nlmibrc3q0/out/v1/51988c898d59478690b6ee815c399b2f/cenc.mpd|drmScheme=clearkey&drmLicense=551d644ba3f2a7337b1b6d3b742d8f3a:ef8a6564b358704c6f79fd2c3f97de8e,) FANCODE - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|drmScheme=clearkey&drmLicense=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47,) SKY CRICKET - AQ,,https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https,) TAPMAD AQ,,https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8,) WILLOW S2 - AQ,,https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/nlmibrc3q0/out/v1/51988c898d59478690b6ee815c399b2f/cenc.mpd|drmScheme=clearkey&drmLicense=551d644ba3f2a7337b1b6d3b742d8f3a:ef8a6564b358704c6f79fd2c3f97de8e,) EUROSPORT EN AQ,,https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8,) A SPORTS HD,,https://live.msnetworks.net/a-sports/master.m3u8,) SD STREAM,,http://193.47.62.44/hls/55666.m3u8,) FANCODE [IND],,https://in-mc-vod.fancode.com/mumbai/4251129_english_hls_cef01bc31792543_1ta-di_h264/index.m3u8",
-        "isHot": true
-    },
-    {
         "eventTitle": "CRICKET | Big Bash League",
         "matchTime": "2026-12-29 14:15:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/187759/image",
@@ -46,7 +36,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/234227/image",
         "team1Title": "United",
         "team2Title": "Khor Fakkan",
-        "streamLink": "SM IPTV Live,,https://khala.futvivosk.com/global/disney4/index.m3u8?token=1d52585e54ca3ef21996b33c0160564623fbb1e8-a0-1798554625-1798500625",
+        "streamLink": "SM IPTV Live,,http://193.47.62.41/hls/DJJJAAA.m3u8",
         "isHot": false
     },
     {
@@ -56,7 +46,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/46332/image",
         "team1Title": "Al-Sharjah",
         "team2Title": "Al-Nasr Dubai",
-        "streamLink": "SM IPTV Live,,https://playztv.pages.dev/sss/index.m3u8",
+        "streamLink": "SM IPTV Live,,http://193.47.62.41/hls/DJJJAA.m3u8",
         "isHot": false
     },
     {
@@ -86,7 +76,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/270807/image",
         "team1Title": "Wadi Degla",
         "team2Title": "Asyut Petroleum",
-        "streamLink": "SM IPTV Live,,https://playztv.pages.dev/sss/index.m3u8",
+        "streamLink": "SM IPTV Live,,http://193.47.62.41/hls/HEEEEA.m3u8",
         "isHot": false
     },
     {
@@ -116,7 +106,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/58687/image",
         "team1Title": "Al-Ain",
         "team2Title": "Ajman",
-        "streamLink": "SM IPTV Live,,https://playztv.pages.dev/sss/index.m3u8",
+        "streamLink": "SM IPTV Live,,http://193.47.62.41/hls/HEEEEAAAA.m3u8",
         "isHot": false
     },
     {
@@ -796,7 +786,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3428/image",
         "team1Title": "Phoenix Suns",
         "team2Title": "Golden State Warriors",
-        "streamLink": "SUNS CAM. FHD,,https://digitalstream.nba.com/s/q/iq__hvRw8y4ipBEHUCkEnRWX2fgoqyT/rep/playout/default/hls-clear/playlist.m3u8?,) WARRIORS CAM. FHD,,https://digitalstream.nba.com/s/q/iq__MS2XawvqTDwcXLXLTuJrrR8WfHG/rep/playout/default/hls-clear/playlist.m3u8?,) SM IPTV Live,,https://live-en.aisports.cc/moviebox/3272337585888284480_1_7262177936890385456/playlist.m3u8?sign=6a33514345b24a78b316e08c00760e21&t=1798516141,) HD SERVER,,https://live1080.nyxelledgepipeline.com/live/channel27.flv,) SERVER 1 HD,,https://chatgpt.hereisman.net/playlist/63588/load-playlist-multi?&.m3u8,) HD QUALITY,,https://live-ng.kinescopecdn.net/5d1cf9e2-7f76-465d-a2a5-846ff2665768/master.m3u8,) LOW QUALITY,,http://193.47.62.44/hls/KKKKfAA.m3u8",
+        "streamLink": "SUNS CAM. FHD,,https://digitalstream.nba.com/s/q/iq__hvRw8y4ipBEHUCkEnRWX2fgoqyT/rep/playout/default/hls-clear/playlist.m3u8?,) WARRIORS CAM. FHD,,https://digitalstream.nba.com/s/q/iq__MS2XawvqTDwcXLXLTuJrrR8WfHG/rep/playout/default/hls-clear/playlist.m3u8?,) SM IPTV Live,,https://sportsbite.org/selfhost/cdn/s-f0da87b48c94e6ea78d1.m3u8?cdn=1,) HD SERVER,,https://live1080.nyxelledgepipeline.com/live/channel27.flv,) SERVER 1 HD,,https://chatgpt.hereisman.net/playlist/63588/load-playlist-multi?&.m3u8,) HD QUALITY,,https://live-ng.kinescopecdn.net/5d1cf9e2-7f76-465d-a2a5-846ff2665768/master.m3u8,) LOW QUALITY,,http://193.47.62.44/hls/KKKKfAA.m3u8",
         "isHot": false
     },
     {
@@ -827,6 +817,16 @@
         "team1Title": "D3 Trophy T20",
         "team2Title": "D3 Trophy T20",
         "streamLink": "T SPORTS HD,,https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8,) T SPORTS - AQ,,https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8,) T SPORTS FHD,,http://103.209.196.22:84/feed1001/index.m3u8,) FANCODE [IND],,https://in-mc-vod.fancode.com/mumbai/4251690_english_hls_69f042dc2964168_1ta-di_h264/index.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "CRICKET | Basil D'Oliveira Trophy",
+        "matchTime": "2026-12-29 14:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/187747/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/187757/image",
+        "team1Title": "South Africa",
+        "team2Title": "England",
+        "streamLink": "WILLOW - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/nlmibrc3q0/out/v1/51988c898d59478690b6ee815c399b2f/cenc.mpd|drmScheme=clearkey&drmLicense=551d644ba3f2a7337b1b6d3b742d8f3a:ef8a6564b358704c6f79fd2c3f97de8e,) FANCODE - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|drmScheme=clearkey&drmLicense=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47,) SKY CRICKET - AQ,,https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https,) TAPMAD AQ,,https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8,) WILLOW S2 - AQ,,https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/nlmibrc3q0/out/v1/51988c898d59478690b6ee815c399b2f/cenc.mpd|drmScheme=clearkey&drmLicense=551d644ba3f2a7337b1b6d3b742d8f3a:ef8a6564b358704c6f79fd2c3f97de8e,) EUROSPORT EN AQ,,https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8,) A SPORTS HD,,https://live.msnetworks.net/a-sports/master.m3u8,) SD STREAM,,http://193.47.62.44/hls/55666.m3u8,) FANCODE [IND],,https://in-mc-vod.fancode.com/mumbai/4251129_english_hls_cef01bc31792543_1ta-di_h264/index.m3u8",
         "isHot": false
     }
 ]
