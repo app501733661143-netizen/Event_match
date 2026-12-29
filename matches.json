@@ -47,7 +47,7 @@
         "team1Title": "Carolina Hurricanes",
         "team2Title": "Tampa Bay Lightning",
         "streamLink": "",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "HOCKEY | NHL",
@@ -56,8 +56,8 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3696/image",
         "team1Title": "Winnipeg Jets",
         "team2Title": "San Jose Sharks",
-        "streamLink": "SM IPTV Live,,https://playztv.pages.dev/sss/index.m3u8",
-        "isHot": false
+        "streamLink": "SM IPTV Live,,https://live-ng.kinescopecdn.net/001a3ba3-61a8-415f-b370-54165b4ae187/master.m3u8",
+        "isHot": true
     },
     {
         "eventTitle": "HOCKEY | NHL",
@@ -66,8 +66,8 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3705/image",
         "team1Title": "Florida Panthers",
         "team2Title": "Nashville Predators",
-        "streamLink": "SM IPTV Live,,https://playztv.pages.dev/sss/index.m3u8",
-        "isHot": false
+        "streamLink": "SM IPTV Live,,https://live-ng.kinescopecdn.net/490d93fe-ad25-4a99-8137-2253e90140e6/master.m3u8",
+        "isHot": true
     },
     {
         "eventTitle": "HOCKEY | NHL",
@@ -76,8 +76,8 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3685/image",
         "team1Title": "Buffalo Sabres",
         "team2Title": "Detroit Red Wings",
-        "streamLink": "SM IPTV Live,,https://playztv.pages.dev/sss/index.m3u8",
-        "isHot": false
+        "streamLink": "SM IPTV Live,,https://live-ng.kinescopecdn.net/f4223cc3-cd32-4059-a6ec-0d0b2e64044f/master.m3u8",
+        "isHot": true
     },
     {
         "eventTitle": "HOCKEY | NHL",
@@ -87,7 +87,7 @@
         "team1Title": "Washington Capitals",
         "team2Title": "Edmonton Oilers",
         "streamLink": "PREMIER SPORTS AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd|drmScheme=clearkey&drmLicense=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19,) SKY TOP EVENT DE AQ,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "CRICKET | Trans-Tasman Trophy",
@@ -97,7 +97,7 @@
         "team1Title": "Australia",
         "team2Title": "New Zealand",
         "streamLink": "TNT SPORTS - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749,) FANCODE AQ,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|drmScheme=clearkey&drmLicense=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6,) TAPMAD - AQ [50 FPS],,https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8,) WILLOW SPORTS AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd|drmScheme=clearkey&drmLicense=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247,) TEN SPORTS HD,,https://live.msnetworks.net/ten-sports/master.m3u8,) PTV SPORTS HD,,https://live.msnetworks.net/ptv-sports/master.m3u8",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "BASKETBALL | NBA",
@@ -106,8 +106,8 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/5539/image",
         "team1Title": "Toronto Raptors",
         "team2Title": "New Orleans Pelicans",
-        "streamLink": "SM IPTV Live,,https://khala.futvivosk.com:443/nba1/mono.m3u8?token=094039c1f37e813ddf82b5ecad10c5abc719e6cd-c3-1798506905-1798488905,) HD SERVER,,https://live1080.nyxelledgepipeline.com/live/channel25.flv",
-        "isHot": false
+        "streamLink": "SM IPTV Live,,http://193.47.62.44/hls/KKKKfA.m3u8,) HD SERVER,,https://live1080.nyxelledgepipeline.com/live/channel25.flv",
+        "isHot": true
     },
     {
         "eventTitle": "WWE | WWE Monday Night RAW",
@@ -116,7 +116,7 @@
         "team2Logo": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_0,w_1920,h_1080/c_fill,w_720,ar_16:9,f_auto,q_auto,g_auto/images/voltaxMediaLibrary/mmsport/wrestling_on_fannation/01j7cr769n5sz41833rh.jpg",
         "team1Title": "WWE RAW",
         "team2Title": "WWE RAW",
-        "streamLink": "SM IPTV,,https://ubuntu.fromthyheart.site/dailymotion/live/playlist/1.m3u8",
+        "streamLink": "SM IPTV,,https://ubuntu.fromthyheart.site/dailymotion/live/playlist/1.m3u8,) SD STREAM BK,,http://193.47.62.41/hls/KKKKf.m3u8",
         "isHot": false
     },
     {
@@ -146,7 +146,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3428/image",
         "team1Title": "Phoenix Suns",
         "team2Title": "Golden State Warriors",
-        "streamLink": "SM IPTV Live,,https://khala.futvivosk.com:443/nba3/mono.m3u8?token=0a0b632403751929c16a6a70b0e1d71507309b72-7a-1798506905-1798488905,) HD SERVER,,https://live1080.nyxelledgepipeline.com/live/channel27.flv",
+        "streamLink": "SM IPTV Live,,http://193.47.62.44/hls/KKKKfAA.m3u8,) HD SERVER,,https://live1080.nyxelledgepipeline.com/live/channel27.flv",
         "isHot": false
     },
     {
