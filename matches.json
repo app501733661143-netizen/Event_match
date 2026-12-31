@@ -80,6 +80,16 @@
         "isHot": true
     },
     {
+        "eventTitle": "BASKETBALL | NBA",
+        "matchTime": "2026-12-31 09:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3428/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3412/image",
+        "team1Title": "Warriors",
+        "team2Title": "Rockets",
+        "streamLink": "NBA FHD,,https://live-ng.kinescopecdn.net/0db50815-f3e2-4295-9689-49136e200178/master.m3u8,) NBA HD,,https://chatgpt.hereisman.net/playlist/9719745504/load-playlist,) NBA TV FHD,,https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/clients/dash/enc/2jbycgm3g3/out/v1/066dd9325648468c9ecdc8b272370931/cenc.mpd|drmScheme=clearkey&drmLicense=84077d18bcf234a42de3745be106a87f:aee3069c062ec8ee6bfdd32985f287ef,) NBA FHD (2),,https://bl.rutube.ru/livestream/d01241e9fd2bc2d65dbf6d74cca02f89/index.m3u8,) 5Sport FHD,,https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8,) 5Sport 4K,,https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_4k_avc/live.livx/playlist.m3u8,) SD SERVER,,http://193.47.62.59/hls/QAQAQAA.m3u8",
+        "isHot": true
+    },
+    {
         "eventTitle": "CRICKET | Afghanistan Premier League",
         "matchTime": "2027-01-07 21:30:00",
         "team1Logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8v9DzWnt_4eLa0hvd_okx9dUt-JUw333fuLLptfhvtw&s=10",
@@ -197,16 +207,6 @@
         "team1Title": "SmackDown",
         "team2Title": "SmackDown",
         "streamLink": "USA TV FHD,,https://vi-cache01.atnicdn.com/live/edsche/viya_usa_hd/dash/viya_usa_hd.mpd|drmScheme=clearkey&drmLicense=66aa6165514229672eab79ab362334ef:7450daee7d7344e9fc7bcdb9b551298f,) SMACK HD,,https://chatgpt.hereisman.net/playlist/61171/load-playlist,) SD SERVER,,http://193.47.62.44/hls/kyyyA.m3u8",
-        "isHot": false
-    },
-    {
-        "eventTitle": "BASKETBALL | NBA",
-        "matchTime": "2026-12-31 09:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3428/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3412/image",
-        "team1Title": "Warriors",
-        "team2Title": "Rockets",
-        "streamLink": "NBA FHD,,https://live-ng.kinescopecdn.net/0db50815-f3e2-4295-9689-49136e200178/master.m3u8,) NBA HD,,https://chatgpt.hereisman.net/playlist/9719745504/load-playlist,) NBA TV FHD,,https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/clients/dash/enc/2jbycgm3g3/out/v1/066dd9325648468c9ecdc8b272370931/cenc.mpd|drmScheme=clearkey&drmLicense=84077d18bcf234a42de3745be106a87f:aee3069c062ec8ee6bfdd32985f287ef,) NBA FHD (2),,https://bl.rutube.ru/livestream/d01241e9fd2bc2d65dbf6d74cca02f89/index.m3u8,) 5Sport FHD,,https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8,) 5Sport 4K,,https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_4k_avc/live.livx/playlist.m3u8,) SD SERVER,,http://193.47.62.59/hls/QAQAQAA.m3u8",
         "isHot": false
     },
     {
