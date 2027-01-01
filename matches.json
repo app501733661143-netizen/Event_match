@@ -20,16 +20,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "BASKETBALL | NBA",
-        "matchTime": "2027-01-01 05:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3413/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3436/image",
-        "team1Title": "Kings",
-        "team2Title": "Nets",
-        "streamLink": "NBA FHD,,https://live-ng.kinescopecdn.net/493808aa-4dab-4672-b9c0-47a85b2a5539/master.m3u8,) NBA HD,,https://chatgpt.hereisman.net/playlist/63795/load-playlist.m3u8,) SD SERVER,,http://193.47.62.41/hls/OPPP.m3u8",
-        "isHot": true
-    },
-    {
         "eventTitle": "AMERICAN FOOTBALL | NCAA Division FBS",
         "matchTime": "2027-01-01 06:30:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/4314/image",
@@ -627,6 +617,16 @@
         "team1Title": "Hornets",
         "team2Title": "Spurs",
         "streamLink": "NBA TV FHD,,https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/clients/dash/enc/2jbycgm3g3/out/v1/066dd9325648468c9ecdc8b272370931/cenc.mpd|drmScheme=clearkey&drmLicense=84077d18bcf234a42de3745be106a87f:aee3069c062ec8ee6bfdd32985f287ef,) NBA FHD (2),,https://bl.rutube.ru/livestream/d01241e9fd2bc2d65dbf6d74cca02f89/index.m3u8,) 5Sport FHD,,https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8,) HD SERVER,,https://chatgpt.hereisman.net/playlist/63753/load-playlist.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | NBA",
+        "matchTime": "2027-01-01 05:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3413/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3436/image",
+        "team1Title": "Kings",
+        "team2Title": "Nets",
+        "streamLink": "NBA FHD,,https://live-ng.kinescopecdn.net/493808aa-4dab-4672-b9c0-47a85b2a5539/master.m3u8,) NBA HD,,https://chatgpt.hereisman.net/playlist/63795/load-playlist.m3u8,) SD SERVER,,http://193.47.62.41/hls/OPPP.m3u8",
         "isHot": false
     },
     {
