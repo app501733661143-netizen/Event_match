@@ -96,7 +96,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/2836/image",
         "team1Title": "Rayo Vallecano",
         "team2Title": "Atlético Madrid",
-        "streamLink": "BeIN2 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd|drmScheme=clearkey&drmLicense=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8,) DSPORTS + FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd|drmScheme=clearkey&drmLicense=f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3,) beIN ENGLISH LaLiga- FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5pcujat5qp/out/v1/9549c38c8ecb4920bb9a86274fb23c82/cenc.mpd|drmScheme=clearkey&drmLicense=14c480a4e02b511c2686238e497770a1:3a48af6173a9a12fcd56e5a0f82e1305,) ESPN DEPORTES+ FHD,,https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd|drmScheme=clearkey&drmLicense=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7,) ESPN DEPORTES HD,,https://chatgpt.hereisman.net/playlist/63869/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) LOW QUALITY (USE VPN),,http://193.47.62.55/hls/KK111AAAA.m3u8|Referer=http://www.fawanews.sc/",
+        "streamLink": "DAZN Multi Commentary,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/2mwcybldte/out/v1/18b4a6dd47b944e6952464925988b083/cenc.mpd|drmScheme=clearkey&drmLicense=42abe3670cb60a0360df0701e990ff55:3c0c1d28a3e78d1339832a51b03bc3a5,) BeIN2 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd|drmScheme=clearkey&drmLicense=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8,) DSPORTS + FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd|drmScheme=clearkey&drmLicense=f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3,) beIN ENGLISH LaLiga- FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5pcujat5qp/out/v1/9549c38c8ecb4920bb9a86274fb23c82/cenc.mpd|drmScheme=clearkey&drmLicense=14c480a4e02b511c2686238e497770a1:3a48af6173a9a12fcd56e5a0f82e1305,) ESPN DEPORTES+ FHD,,https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd|drmScheme=clearkey&drmLicense=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7,) ESPN DEPORTES HD,,https://chatgpt.hereisman.net/playlist/63869/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) HD QUALITY 2,,https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4565689_gqzm.m3u8?auth_key=1798897591-0-0-5b6cf793f44204c0a628ad41b664a8cf&token=16b0cb0bcdd6bda8&device=4&platform=rrty,) LOW QUALITY (USE VPN),,http://193.47.62.55/hls/KK111AAAA.m3u8|Referer=http://www.fawanews.sc/",
         "isHot": true
     },
     {
@@ -137,7 +137,7 @@
         "team1Title": "Torino",
         "team2Title": "Venezia",
         "streamLink": "",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | Serie A",
@@ -147,7 +147,7 @@
         "team1Title": "Fiorentina",
         "team2Title": "Lazio",
         "streamLink": "SPORT1 CZ FHD,,https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "OTHER | SKI JUMPING",
