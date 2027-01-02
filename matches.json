@@ -10,16 +10,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "HOCKEY | NHL",
-        "matchTime": "2027-01-02 05:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3697/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3689/image",
-        "team1Title": "Pittsburgh Penguins",
-        "team2Title": "Minnesota Wild",
-        "streamLink": "SERVER+ HD,,https://chatgpt.hereisman.net/playlist/63852/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SPORTSCAST,,https://live-ng.kinescopecdn.net/928b6ceb-8c3b-44bb-ad59-0f207c9f7101/master.m3u8",
-        "isHot": true
-    },
-    {
         "eventTitle": "BOXING | WWE Friday Night SmackDown",
         "matchTime": "2027-01-02 06:00:00",
         "team1Logo": "https://www.wwe.com/f/styles/wwe_show_logo_l/public/all/2024/09/Smackdown_LOGO--c8e0b09904cb1356d309a8ea2acb0422.png",
@@ -107,7 +97,7 @@
         "team1Title": "Utah Jazz",
         "team2Title": "Boston Celtics",
         "streamLink": "SPORTSCAST,,https://live-ng.kinescopecdn.net/ebca5768-6329-470e-afa8-8ebf3a1778d7/master.m3u8,) LOW QUALITY (USE VPN),,http://193.47.62.55/hls/NOOOAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | A-League Men",
@@ -1157,6 +1147,16 @@
         "team1Title": "Washington Wizards",
         "team2Title": "San Antonio Spurs",
         "streamLink": "NBA TV FHD,,https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/clients/dash/enc/2jbycgm3g3/out/v1/066dd9325648468c9ecdc8b272370931/cenc.mpd|drmScheme=clearkey&drmLicense=84077d18bcf234a42de3745be106a87f:aee3069c062ec8ee6bfdd32985f287ef,) NBA FHD 2,,https://live-ng.kinescopecdn.net/24e56fab-b65f-4712-9c10-9999560f99e7/master.m3u8|Referer=http://www.fawanews.sc/,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/VIIIAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) 5Sport FHD,,https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "HOCKEY | NHL",
+        "matchTime": "2027-01-02 05:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3697/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3689/image",
+        "team1Title": "Pittsburgh Penguins",
+        "team2Title": "Minnesota Wild",
+        "streamLink": "SERVER+ HD,,https://chatgpt.hereisman.net/playlist/63852/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SPORTSCAST,,https://live-ng.kinescopecdn.net/928b6ceb-8c3b-44bb-ad59-0f207c9f7101/master.m3u8",
         "isHot": false
     }
 ]
